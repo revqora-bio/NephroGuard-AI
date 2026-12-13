@@ -4,7 +4,7 @@
 
 A biomedical engineering research prototype exploring better kidney screening follow-up through transparent longitudinal laboratory data review.
 
-Developed for discussion by Siddhartha V Hosamani, Biomedical Engineering student, Bengaluru. AI-assisted prototyping was used.
+Developed for discussion by Siddhartha V Hosamani, Biomedical Engineering student, Bengaluru. Part of the emerging [Revqora](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/revqora/) innovation ecosystem, alongside [Revqora Bio](mailto:revqorabio@gmail.com). AI-assisted prototyping was used.
 
 > Research and education only. All records are fictional. This prototype is rule-based, not a trained AI model, and is not clinically validated. It must not be used for diagnosis or treatment.
 
@@ -50,3 +50,14 @@ HTML, CSS and vanilla JavaScript; client-side rendering and synthetic sample rec
 Clinical mentors, biomedical engineers and AI researchers are welcome to propose improvements through GitHub issues. Please do not share patient records or confidential information.
 
 Licensing terms have not yet been selected by the repository owner.
+
+
+## Project identity and current status
+
+- **Project:** NephroGuard AI — early-stage kidney-health research prototype.
+- **Creator:** Siddhartha V Hosamani.
+- **Parent ecosystem:** [Revqora](https://sidduvhosamani.github.io/Siddhartha-V-Hosamani.-Portfolio/revqora/) (emerging initiative, not a registered company).
+- **Current implementation:** Transparent, rule-based review of fictional creatinine, eGFR and urine ACR data. No trained clinical machine-learning model is claimed.
+- **Limitations:** Not clinically validated; not a medical device, diagnostic tool or replacement for clinical judgment.
+- **Next steps:** Domain expert review, controlled data governance, evaluation design, usability testing and validation before any real-world clinical consideration.
+- **Branding:** NephroGuard AI is a project identity; no separate social account is necessary at this stage.
