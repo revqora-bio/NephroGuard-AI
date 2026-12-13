@@ -10,7 +10,7 @@ Developed for discussion by Siddhartha V Hosamani, Biomedical Engineering studen
 
 ## Demo
 
-GitHub Pages URL (once enabled): https://sidduvhosamani.github.io/NephroGuard-AI/
+GitHub Pages URL (once enabled): https://revqora-bio.github.io/NephroGuard-AI/
 
 Alternatively, open `index.html` locally in a modern browser. No server, API key, account or installation is needed.
 
